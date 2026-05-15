@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>模块一：揭开黑盒子 — 智识·AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<nav class="nav">
+  <a href="index.html" class="nav-brand"><div class="nav-brand-icon">智</div><span class="nav-brand-name">智识·AI</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">首页</a></li>
+    <li><a href="module1.html" class="active">模块一</a></li>
+    <li><a href="module2.html">模块二</a></li>
+    <li><a href="module3.html">模块三</a></li>
+    <li><a href="module4.html">模块四</a></li>
+    <li><a href="module5.html">模块五</a></li>
+    <li><a href="ethics.html">伦理演练</a></li>
+    <li><a href="module2.html" class="nav-cta">下一模块</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero">
+  <div>
+    <div class="module-tag" style="background:#c8ede3;color:#0d6e5a">模块一 · 认知基础</div>
+    <h1 class="page-title">揭开黑盒子：<br>生成式AI是什么？</h1>
+    <p class="page-sub">在使用任何工具之前，理解它如何运作是明智使用的前提。本模块带你认识生成式AI的底层逻辑——不是要你成为工程师，而是让你能做出更聪明的判断。</p>
+    <div style="display:flex;gap:16px;margin-top:28px;flex-wrap:wrap">
+      <span style="font-size:13px;color:var(--ink3)">⏱ 约90分钟</span>
+      <span style="font-size:13px;color:var(--ink3)">📚 4个学习单元</span>
+      <span style="font-size:13px;color:var(--ink3)">🎯 入门级</span>
+    </div>
+  </div>
+  <div>
+    <div class="progress-card">
+      <div class="pc-title">本模块单元</div>
+      <ul class="pc-list">
+        <li class="current">1.1 AI不是「懂事的机器人」</li>
+        <li>1.2 大语言模型的工作原理</li>
+        <li>1.3 什么是「幻觉」？</li>
+        <li>1.4 训练数据与偏见</li>
+      </ul>
+      <div style="margin-top:20px;padding-top:20px;border-top:1px solid var(--paper3)">
+        <a href="module2.html" class="btn btn-teal" style="width:100%;justify-content:center;display:flex">进入模块二 →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="content-section">
+
+<div class="unit" id="u1">
+  <div class="unit-num">单元 1.1</div>
+  <div class="unit-title">AI不是「懂事的机器人」——破除常见迷思</div>
+  <div class="unit-intro" style="margin-bottom:28px">在开始学习如何使用AI之前，我们需要先厘清一件事：你对AI的认识，很可能来自科幻电影、新闻标题，或者朋友的夸大描述。让我们从零开始，建立准确的认知框架。</div>
+
+  <div class="content-block">
+    <h3>三种最常见的AI迷思</h3>
+    <p>当一般人谈到「AI很厉害」或「AI很危险」时，他们脑中通常有一些并不准确的预设。这些迷思既可能让你过度信任AI，也可能让你在不恰当的地方拒绝使用AI。</p>
+  </div>
+
+  <div class="key-concepts">
+    <div class="concept">
+      <div class="concept-term">❌ 迷思一：AI「知道」答案</div>
+      <div class="concept-def">AI并不是在查阅一个答案数据库。它是在根据统计模式「预测」最可能出现的下一个词。它不「知道」，它是在「猜测」——虽然通常猜得很准。</div>
+    </div>
+    <div class="concept">
+      <div class="concept-term">❌ 迷思二：AI「理解」你的意思</div>
+      <div class="concept-def">AI处理的是语言的统计模式，而非语义内容。它没有意图、没有理解，也没有意识。当它「看起来很懂你」时，那是因为它见过无数类似的对话。</div>
+    </div>
+    <div class="concept">
+      <div class="concept-term">❌ 迷思三：AI有固定的「知识截止日」</div>
+      <div class="concept-def">虽然训练数据有截止日期，但更大的问题是：即使是截止日期之内的信息，AI也可能记错、混淆或凭空捏造。时间新旧不是核实的唯一标准。</div>
+    </div>
+  </div>
+
+  <div class="callout callout-teal">
+    <div class="callout-title">🔑 核心认知</div>
+    <p>生成式AI是一种极其复杂的「文字接龙机器」。它根据你输入的文字，预测最有可能跟在后面的文字序列。这个过程非常强大——但它与「思考」或「理解」有根本上的不同。</p>
+  </div>
+
+  <div class="content-block">
+    <h3>那AI「到底能做什么」？</h3>
+    <p>AI在以下方面表现出色：<strong>语言流畅性</strong>（生成语法正确、逻辑连贯的文字）、<strong>模式识别</strong>（辨识并套用各种写作风格、格式）、<strong>知识整合</strong>（综合训练数据中的大量信息）、<strong>多工适应</strong>（在同一对话中切换不同任务）。</p>
+    <p>AI表现较差的方面：<strong>事实准确性</strong>（可能自信地说出错误的具体信息）、<strong>时效性</strong>（训练数据有截止日期）、<strong>个人化判断</strong>（不了解你的具体情境与需求）、<strong>因果推理</strong>（深层逻辑推导容易出错）。</p>
+  </div>
+
+  <div class="quiz-box">
+    <h3>🧠 理解测验 1.1</h3>
+    <div class="quiz-q">以下哪个说法最准确地描述了生成式AI的工作方式？</div>
+    <div class="quiz-opts">
+      <button class="quiz-opt" onclick="check(this,false,'AI并没有真正理解问题——它在进行复杂的统计预测，而非推理。这个区别非常重要，因为它解释了AI为何有时会自信地说出错误的话。')">AI像人类一样理解问题，然后从记忆中找出正确答案</button>
+      <button class="quiz-opt" onclick="check(this,true,'正确！AI通过统计模式预测下一个词，这让它能生成流畅的文字，但也解释了为何它有时会自信地说出完全错误的信息。理解这一点是批判性使用AI的基础。')">AI根据统计模式预测最可能出现的词语序列，而非「知道」或「理解」</button>
+      <button class="quiz-opt" onclick="check(this,false,'AI并没有一个储存了所有信息的数据库。它的知识是分散地嵌入在模型参数中，且常常不可靠，尤其是具体细节。')">AI有一个巨大的数据库，每次回应都是从中精准查找</button>
+      <button class="quiz-opt" onclick="check(this,false,'虽然AI有超强的模式识别能力，但「完美判断」是误解——它没有判断力，只有统计预测能力，在涉及价值观、伦理、个人情境的问题上尤其如此。')">AI具有超人类的判断能力，在大多数任务上优于人类</button>
+    </div>
+    <div class="feedback" id="fb1"></div>
+  </div>
+</div>
+
+<div class="unit" id="u2">
+  <div class="unit-num">单元 1.2</div>
+  <div class="unit-title">大语言模型的工作原理（给非技术人的解释）</div>
+  <div class="unit-intro" style="margin-bottom:28px">你不需要成为AI工程师，但了解「大语言模型」（LLM）的基本运作逻辑，能让你更精准地知道何时可以信任它、何时需要验证。</div>
+
+  <div class="content-block">
+    <h3>训练：在大量文字中学习模式</h3>
+    <p>大语言模型的「学习」过程是这样的：工程师收集了互联网上、书籍中、论文里的海量文字——可能多达数万亿个词。然后让电脑反复练习一件事：「给你前面的文字，猜下一个词是什么？」</p>
+    <p>经过数亿次的试错调整，模型学会了语言的统计规律：「如果前面说了『天空是』，后面最常出现的是『蓝色的』」；「如果前面是一篇科学论文的风格，后面的格式应该是这样的」。</p>
+  </div>
+
+  <div class="callout callout-amber">
+    <div class="callout-title">⚠️ 这意味着什么？</div>
+    <p>AI学到的是「什么样的文字通常跟在什么样的文字后面」——不是「什么是真实的」。因此，如果训练数据中有错误的说法出现了很多次，AI可能学到了这个错误。如果某个事实在训练数据中出现得不够多，AI可能会「猜」出一个听起来合理但并不正确的版本。</p>
+  </div>
+
+  <div class="example-box">
+    <div class="example-box-head">📖 类比理解</div>
+    <div class="example-box-body">
+      <p><strong>把AI想象成一个「极度博览群书的语言模式辨识者」：</strong></p>
+      <p>他读过几乎所有人写过的东西，对语言的模式和风格了如指掌。你问他任何问题，他都能流畅地说出听起来很像正确答案的话——因为他知道「这种问题通常会有这样的答案」。</p>
+      <p>但他的问题是：他说的话是从记忆中「重组」出来的，而不是实时查验的事实。当他说「西班牙首都是马德里」，他可能是对的；但当他说「某篇论文的作者是某人」，他可能是在说一个听起来很合理的组合——但那篇论文根本不存在。</p>
+    </div>
+  </div>
+
+  <div class="content-block">
+    <h3>推论：每次回应都是即时生成</h3>
+    <p>当你向AI提问时，它并非在「查数据库」。它是逐字（更准确地说，逐「token」）生成回应的——每生成一个词，就把这个词加入已有的上下文，再预测下一个词。</p>
+    <p>这个特性有几个重要含义：AI的回应受你的问题措辞影响极大（这是为什么提示词技巧很重要）；AI不会「思考完再说」——它是边生成边说，没有全局规划；如果它在生成过程中走偏了，它通常不会自己察觉并纠正。</p>
+    <h3>上下文窗口的局限</h3>
+    <p>AI只能「看到」当前对话的一定范围，称为「上下文窗口」。超出这个范围的内容，它就「忘了」。更重要的是：它的每次对话之间没有记忆——昨天你跟它说的，今天它完全不记得。</p>
+    <p>这意味着：在长对话中，AI可能会忘记你早些时候说过的限制条件；每次对话都是全新的，不要期待它「记住你」；它也没有办法从与你的互动中「成长」或「学习」（除非是通过特别设计的功能）。</p>
+  </div>
+</div>
+
+<div class="unit" id="u3">
+  <div class="unit-num">单元 1.3</div>
+  <div class="unit-title">什么是「幻觉」？——AI自信说错话的现象</div>
+  <div class="unit-intro" style="margin-bottom:28px">「幻觉」是生成式AI最需要大学生了解的特性。它指的是AI以完全自信的语气，生成事实上不存在或错误的信息。理解幻觉的发生原因，是避免被AI误导的关键。</div>
+
+  <div class="content-block">
+    <h3>为什么AI会「幻觉」？</h3>
+    <p>记住：AI的本质是「预测最可能出现的词」。问题在于，它无法区分「说出来听起来正确」和「实际上正确」之间的差异。对AI而言，生成一个听起来合理的答案，和生成一个实际上正确的答案，在机制上是同一件事。</p>
+    <p>加上AI的训练目标是让回应流畅、有帮助、让使用者满意——这进一步强化了它倾向于「给出一个答案」而不是说「我不确定」的行为。</p>
+  </div>
+
+  <div class="case-study">
+    <div class="case-label">📰 真实案例</div>
+    <div class="case-title">「幻觉引用」：不存在的学术论文</div>
+    <div class="case-body">2023年，美国一位律师使用ChatGPT协助撰写法律摘要。AI引用了数篇看似合法的法院判决——有完整的案件名称、法院名称、判决日期。律师在没有核实的情况下提交了法律文件。法官发现这些判决根本不存在，该律师因此面临严重的法律责任和职业处分。AI生成了结构完整、风格专业的「假引用」。</div>
+    <div class="case-analysis">
+      <div class="case-analysis-title">对大学生的启示：</div>
+      <p style="font-size:14px;color:var(--ink2);line-height:1.7">任何AI提供的文献引用、统计数字、历史事件细节，都必须独立核实。AI「听起来很有把握」不等于「事实上是正确的」。学术论文中引用的每一个来源，都必须你亲自查看确认。</p>
+    </div>
+  </div>
+
+  <div class="key-concepts">
+    <div class="concept">
+      <div class="concept-term">🚨 高风险：具体细节</div>
+      <div class="concept-def">精确的统计数字、特定作者的引用、地址电话、历史事件的具体日期与人名——这些「细节」类信息幻觉率很高。</div>
+    </div>
+    <div class="concept">
+      <div class="concept-term">🚨 高风险：冷门知识</div>
+      <div class="concept-def">训练数据中较少出现的主题（小语种的学者、地区性历史事件、新兴研究领域），AI倾向于填补空白而非承认不知道。</div>
+    </div>
+    <div class="concept">
+      <div class="concept-term">⚠️ 中等风险：综合推论</div>
+      <div class="concept-def">需要整合多个信息做出判断的问题，AI可能正确整合，也可能在某个环节引入错误而你难以察觉。</div>
+    </div>
+  </div>
+
+  <div class="callout callout-teal">
+    <div class="callout-title">✅ 实用原则</div>
+    <p><strong>越具体的信息，越需要核实。</strong>宏观的概念解释（「什么是通货膨胀」）幻觉风险相对低；但具体的数据（「中国2023年通货膨胀率」）就必须核实。永远不要在学术作业中直接引用AI提供的文献，没有例外。</p>
+  </div>
+
+  <div class="quiz-box">
+    <h3>🧠 理解测验 1.3</h3>
+    <div class="quiz-q">你请AI推荐五篇关于「气候变化对农业影响」的学术论文，它给了你五篇看起来格式完整的引用。你应该怎么做？</div>
+    <div class="quiz-opts">
+      <button class="quiz-opt" onclick="check2(this,false,'AI提供的学术引用幻觉率极高——即使格式完美、作者名字听起来真实，论文可能根本不存在。「格式正式」不等于「内容真实」，必须逐一核实。')">直接使用，AI提供的格式很正式，应该是真实的</button>
+      <button class="quiz-opt" onclick="check2(this,false,'数量不是可信度的保证。即使是五篇，每一篇都可能是虚构的——AI生成一篇假引用和生成五篇假引用的难度是一样的。')">只用其中两三篇，减少出错概率</button>
+      <button class="quiz-opt" onclick="check2(this,true,'正确！学术引用必须逐一核实。使用Google Scholar、学校数据库，搜索确认论文是否存在、作者是否正确、出版年份是否一致。这是不可省略的步骤，没有例外。')">逐一在学术数据库（如Google Scholar）中核实每篇论文是否真实存在</button>
+      <button class="quiz-opt" onclick="check2(this,false,'在Google搜索标题找到有结果不等于论文真实——AI可能生成了一个与某真实论文相似但细节有偏差的引用，需要对照完整信息（期刊名、作者、页码）确认。')">在Google搜索论文标题，找到有结果的就算确认了</button>
+    </div>
+    <div class="feedback" id="fb2"></div>
+  </div>
+</div>
+
+<div class="unit" id="u4">
+  <div class="unit-num">单元 1.4</div>
+  <div class="unit-title">训练数据与偏见——AI的「世界观」从哪里来</div>
+  <div class="unit-intro" style="margin-bottom:28px">AI学习的文字来自网络、书籍和各种文本——而这些文本都是人类写的，带有人类社会的偏见、不平等与局限。理解这一点，让你能更批判性地使用AI的输出。</div>
+
+  <div class="content-block">
+    <h3>训练数据的典型偏差</h3>
+    <p><strong>语言偏差：</strong>英语文本远多于其他语言，这意味着AI在处理英语任务时通常表现更好，而且它对世界的「默认理解」更多是英语语境的。</p>
+    <p><strong>文化偏差：</strong>西方国家、主流文化的内容远多于其他地区。AI对「医生」的预设可能更倾向男性；对「美丽」的预设可能更倾向特定肤色。这些偏见是训练数据的反映。</p>
+    <p><strong>时代偏差：</strong>互联网早期的文字到现在的文字都在训练数据中，不同时代、不同价值观的内容可能相互冲突。</p>
+    <p><strong>观点偏差：</strong>在争议性话题上，训练数据中某些观点可能比其他观点出现得更频繁，AI的回应会不自觉地反映这种倾斜。</p>
+  </div>
+
+  <div class="compare-grid">
+    <div class="compare-bad">
+      <div class="compare-label">⚠️ 偏见的实际表现</div>
+      <div class="compare-text">
+        <p>当你问AI「描述一位成功的CEO」，它可能预设生成一个男性形象；当你问「描述一个典型的农村家庭」，它的描述可能充满城市中产阶级对农村的刻板印象；当你要求AI评估不同国家的政策，它的框架可能无意识地倾向西方自由主义标准。</p>
+      </div>
+    </div>
+    <div class="compare-good">
+      <div class="compare-label">✅ 如何应对偏见</div>
+      <div class="compare-text">
+        <p>主动提问：「这个观点有没有可能带有文化偏见？」要求AI「从多个不同立场分析这个问题」。对于涉及特定群体、文化或地区的内容，不要轻信AI的概括。特别是在学术写作中，要主动寻找更直接的一手资料来源。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="case-study">
+    <div class="case-label">💡 思考案例</div>
+    <div class="case-title">AI偏见对学术研究的影响</div>
+    <div class="case-body">一位社会科学系的学生用AI协助整理文献综述，主题是「全球化对发展中国家的影响」。AI的摘要主要反映了西方学者的观点，对发展中国家学者的本土理论视角几乎没有呈现。学生因为依赖AI的整理，在论文中无意识地复制了这种观点的不均衡。</div>
+    <div class="case-analysis">
+      <div class="case-analysis-title">思考问题：</div>
+      <p style="font-size:14px;color:var(--ink2);line-height:1.7">在你的学科领域，哪些类型的知识或观点最可能在AI的训练数据中被低估或忽略？你应该如何主动补充这些缺口？</p>
+    </div>
+  </div>
+
+  <div class="callout callout-blue">
+    <div class="callout-title">📌 模块一总结</div>
+    <p><strong>你现在应该知道：</strong>AI是统计预测机器，不是理解机器；幻觉是AI的固有特性，不是偶尔发生的错误；训练数据的偏差会反映在AI的输出中；所有这些特性都不会因为AI回答得「很有把握」或「格式很正式」而消失。</p>
+    <p style="margin-top:8px"><strong>带着这些认识进入下一模块：</strong>当你知道AI有这些局限，你就能更聪明地设计使用AI的方式——而不是盲目依赖它。</p>
+  </div>
+</div>
+
+</div>
+
+<div class="nav-actions">
+  <a href="index.html" class="btn btn-outline">← 返回首页</a>
+  <a href="module2.html" class="btn btn-teal">进入模块二：学术诚信 →</a>
+</div>
+
+<footer><div class="footer-inner">
+  <div><div class="footer-brand">智识·AI</div><div class="footer-note">大学生生成式AI素养学习平台</div></div>
+  <div class="footer-links"><a href="index.html">首页</a><a href="module2.html">下一模块</a><a href="ethics.html">伦理演练</a></div>
+</div></footer>
+
+<script>
+function check(btn,ok,msg){
+  document.querySelectorAll('#u1 .quiz-opt').forEach(b=>{b.classList.add('disabled');b.onclick=null;});
+  btn.classList.add(ok?'correct':'wrong');
+  const f=document.getElementById('fb1');
+  f.textContent=(ok?'✓ ':'✗ ')+msg;
+  f.className='feedback '+(ok?'feedback-correct':'feedback-wrong')+' show';
+}
+function check2(btn,ok,msg){
+  document.querySelectorAll('#u3 .quiz-opt').forEach(b=>{b.classList.add('disabled');b.onclick=null;});
+  btn.classList.add(ok?'correct':'wrong');
+  const f=document.getElementById('fb2');
+  f.textContent=(ok?'✓ ':'✗ ')+msg;
+  f.className='feedback '+(ok?'feedback-correct':'feedback-wrong')+' show';
+}
+const units=['u1','u2','u3','u4'];
+const items=document.querySelectorAll('.pc-list li');
+window.addEventListener('scroll',()=>{
+  let cur=0;
+  units.forEach((id,i)=>{const el=document.getElementById(id);if(el&&window.scrollY>el.offsetTop-200)cur=i;});
+  items.forEach((li,i)=>li.classList.toggle('current',i===cur));
+});
+</script>
+</body></html>
